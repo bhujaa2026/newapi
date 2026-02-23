@@ -9,6 +9,7 @@ def get_weather(city: str):
         "Chennai": "32°C",
         "Delhi": "28°C",
         "Mumbai": "30°C"
+        "coimbatore": "-10c"
     }
 
     return {
